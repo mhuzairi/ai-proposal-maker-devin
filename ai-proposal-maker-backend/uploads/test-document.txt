@@ -1,0 +1,50 @@
+# Sample RFP Document for Testing
+
+## Project Overview
+We are seeking a software development partner to build a comprehensive e-commerce platform for our retail business.
+
+## Requirements
+- Modern web application with responsive design
+- User authentication and authorization system
+- Product catalog management
+- Shopping cart and checkout functionality
+- Payment gateway integration (Stripe, PayPal)
+- Order management system
+- Admin dashboard for inventory management
+- Search and filtering capabilities
+- Customer reviews and ratings
+- Email notifications for orders
+
+## Technical Specifications
+- Frontend: React.js or Vue.js
+- Backend: Node.js or Python
+- Database: PostgreSQL or MongoDB
+- Cloud hosting on AWS or Azure
+- Mobile-responsive design
+- SEO optimization
+- Performance optimization
+
+## Timeline
+- Project kickoff: January 15, 2024
+- Design phase completion: February 15, 2024
+- Development phase completion: May 15, 2024
+- Testing and deployment: June 1, 2024
+- Go-live date: June 15, 2024
+
+## Budget
+- Total project budget: $75,000 - $100,000
+- Payment terms: 30% upfront, 40% at milestone completion, 30% upon delivery
+
+## Deliverables
+- Complete source code
+- Technical documentation
+- User manual
+- 3 months of post-launch support
+- Training for internal team
+
+## Evaluation Criteria
+- Technical expertise and experience
+- Portfolio of similar projects
+- Cost-effectiveness
+- Timeline adherence
+- Communication and project management approach
